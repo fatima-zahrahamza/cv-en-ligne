@@ -96,13 +96,18 @@ h2.section {
 }
 
 /* ===== Colonne gauche ===== */
+/* Le cadre gris suit la hauteur de la colonne de droite ;
+   les 4 sections sont réparties à espacement égal. */
 .lateral {
   padding: 9pt;
   background: #eef2f5;
-  align-self: start;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.lateral section + section { margin-top: 10.7pt; }
+.lateral section + section { margin-top: 19pt; }
 
 .lateral li,
 .lateral p {
@@ -128,7 +133,7 @@ h2.section {
 }
 
 /* ===== Colonne droite ===== */
-.principal { padding: 9pt 4.2pt 0 0; }
+.principal { padding: 9pt 4.2pt 14pt 0; }
 
 .principal section + section { margin-top: 14.5pt; }
 
