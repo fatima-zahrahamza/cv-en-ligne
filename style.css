@@ -1,0 +1,170 @@
+/* ===== Page A4 ===== */
+@page { size: A4; margin: 0; }
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #3c4858;
+  font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+p, ul, h1, h2, h3 { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: #1b4f72; text-decoration: none; }
+
+.page {
+  width: 595.32pt;
+  min-height: 841.92pt;
+  margin: 0 auto;
+  padding: 35.9pt 27.8pt 0;
+  background: #ffffff;
+}
+
+/* ===== En-tête ===== */
+h1 {
+  text-align: center;
+  font-size: 26pt;
+  line-height: 26pt;
+  font-weight: 700;
+  color: #1b2a3b;
+  text-transform: uppercase;
+}
+
+.sous-titre {
+  margin-top: 9.8pt;
+  text-align: center;
+  font-size: 12.5pt;
+  line-height: 12.5pt;
+  color: #5a6978;
+}
+
+.trait {
+  height: 0.8pt;
+  margin: 10.2pt -0.9pt 0;
+  background: #cbd5e1;
+}
+
+/* ===== Bloc PROFIL ===== */
+.profil {
+  margin-top: 9.9pt;
+  padding: 7pt 10.9pt 8pt 10pt;
+  background: #f4f6f8;
+  border-left: 2.2pt solid #1b2a3b;
+}
+
+.profil h2 {
+  margin: 0 -1.5pt 6pt;
+  padding: 0 1.5pt 1.5pt;
+  font-size: 11.5pt;
+  line-height: 15pt;
+  font-weight: 700;
+  color: #1b2a3b;
+  border-bottom: 0.5pt solid #cbd5e1;
+}
+
+.profil p {
+  font-size: 9.5pt;
+  line-height: 13.35pt;
+  color: #3c4858;
+}
+
+.profil p + p { margin-top: 3.2pt; }
+
+/* ===== Deux colonnes ===== */
+.colonnes {
+  display: grid;
+  grid-template-columns: 190pt 1fr;
+  column-gap: 11.5pt;
+  margin-top: 19.4pt;
+  margin-left: 0.5pt;
+}
+
+/* Titres de section (les deux colonnes) */
+h2.section {
+  margin: 0 -1.4pt 5pt;
+  padding: 2.3pt 1.4pt 4.2pt;
+  font-size: 11pt;
+  line-height: 11pt;
+  font-weight: 700;
+  color: #1b2a3b;
+  text-transform: uppercase;
+  border-bottom: 0.7pt solid #64748b;
+}
+
+/* ===== Colonne gauche ===== */
+.lateral {
+  padding: 9pt;
+  background: #eef2f5;
+  align-self: start;
+}
+
+.lateral section + section { margin-top: 10.7pt; }
+
+.lateral li,
+.lateral p {
+  font-size: 8.5pt;
+  line-height: 11.7pt;
+  margin-bottom: 2.3pt;
+  color: #3c4858;
+}
+
+.lateral b { color: #1b2a3b; font-weight: 700; }
+.lateral .lien { font-size: 8pt; }
+
+.lateral .puces li {
+  position: relative;
+  padding-left: 9pt;
+}
+
+.lateral .puces li::before {
+  content: "\2022";
+  position: absolute;
+  left: 0;
+  color: #1b2a3b;
+}
+
+/* ===== Colonne droite ===== */
+.principal { padding: 9pt 4.2pt 0 0; }
+
+.principal section + section { margin-top: 14.5pt; }
+
+.principal li,
+.principal article {
+  margin-bottom: 6.9pt;
+}
+
+.principal li:last-child,
+.principal article:last-child { margin-bottom: 0; }
+
+.principal h3 {
+  font-size: 9.5pt;
+  line-height: 14pt;
+  font-weight: 700;
+  color: #1b2a3b;
+}
+
+.principal h3::before {
+  content: "\25CF";
+  display: inline-block;
+  width: 8.4pt;
+  margin-right: 0.4pt;
+  font-size: 6.5pt;
+  vertical-align: 0.5pt;
+  color: #1b2a3b;
+}
+
+.principal li p,
+.principal article p {
+  padding-left: 12.8pt;
+  font-size: 9pt;
+  line-height: 12.4pt;
+  color: #3c4858;
+}
+
+@media print {
+  .page { margin: 0; }
+}
